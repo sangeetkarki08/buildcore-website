@@ -25,3 +25,7 @@ Lessons without a video show "Video coming soon" and their steps.
 - `downloads/BuildCore_Web_User_Guide_2.61.pdf` holds all of it in one file.
 - `assets/lessons.js`: W1 to W10 are written lessons for the web version.
 - The site has no app screenshots: the Screenshots page and the `img` folder were removed in December 2026 (still in the git history).
+
+## 6. The chat (Ask BuildCore)
+`assets/site.js` adds it to every page. It is one file, `assets/buildcore-chat.js`, with the answers inside: no server, no AI cost, and questions are not sent anywhere.
+The answers are the same as in the web version. To change them, edit `engine/help_howto.md` in the app's repository, run `make_chat.py` and replace the file here.

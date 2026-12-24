@@ -363,7 +363,7 @@ footer .cols a{display:block;color:var(--d-mute);padding:4px 0}
 footer .cols a:hover{color:#fff;text-decoration:none}
 footer p{color:var(--d-mute)}
 footer .legal{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:56px;padding-top:24px;border-top:1px solid var(--d-line);font-size:.84rem}
-.totop{position:fixed;right:20px;bottom:20px;width:48px;height:48px;border-radius:50%;border:0;background:var(--grad);color:#1a0f00;font-size:1.2rem;font-weight:900;cursor:pointer;box-shadow:0 10px 30px rgba(245,120,50,.4);opacity:0;transform:translateY(20px);transition:opacity .3s,transform .3s;z-index:70;pointer-events:none}
+.totop{position:fixed;right:20px;bottom:84px;width:48px;height:48px;border-radius:50%;border:0;background:var(--grad);color:#1a0f00;font-size:1.2rem;font-weight:900;cursor:pointer;box-shadow:0 10px 30px rgba(245,120,50,.4);opacity:0;transform:translateY(20px);transition:opacity .3s,transform .3s;z-index:70;pointer-events:none}
 .totop.show{opacity:1;transform:none;pointer-events:auto}
 
 /* sub nav */
@@ -475,7 +475,7 @@ h1,h2,h3,p,li,td,th,summary{overflow-wrap:break-word}
   .tl{padding-left:26px}.tl .it{padding-left:14px}.tl .it::before{left:-23px}
   .dl{flex-direction:column;gap:4px}
   .steps li{padding-left:44px}
-  .totop{right:14px;bottom:calc(14px + env(safe-area-inset-bottom))}
+  .totop{right:18px;bottom:calc(80px + env(safe-area-inset-bottom))}
 }
 @media (max-width:480px){
   .hero .ctas .btn,.cta .ctas .btn,.page-hero .ctas .btn{width:100%;justify-content:center}
@@ -524,7 +524,7 @@ h1,h2,h3,p,li,td,th,summary{overflow-wrap:break-word}
 @media print{
   @page{size:A4;margin:16mm 15mm}
   html{font-size:10.5pt!important}
-  .top,.sbar,footer,.totop,.guide aside,.gtoc,.blob,.gridfx,.noprint,.lb{display:none!important}
+  .top,.sbar,footer,.totop,#buildcore-chat,.guide aside,.gtoc,.blob,.gridfx,.noprint,.lb{display:none!important}
   .page-hero{background:#fff;color:#000;padding:0 0 10mm}.page-hero h1{color:var(--navy)}.page-hero p{color:#333}.page-hero .crumbs span{color:#333;border-color:#ccc}
   .guide{display:block}.guide article{max-width:none}
   section{padding:0!important}

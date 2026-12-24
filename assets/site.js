@@ -162,4 +162,11 @@
   });
 
   onScroll();
+
+  /* Ask BuildCore: the chat helper, on every page (see DEPLOY.md, section 6) */
+  var chat = document.createElement('script'), own = document.querySelector('script[src$="assets/site.js"]');
+  chat.src = (own ? own.getAttribute('src') : 'assets/site.js').replace(/site\.js$/, 'buildcore-chat.js');
+  chat.setAttribute('data-z', '110');            // above the page, below the video window
+  if (C.webUrl) chat.setAttribute('data-app', C.webUrl);
+  document.body.appendChild(chat);
 })();
