@@ -39,3 +39,9 @@ All motion is plain CSS/JS in assets/style.css and assets/site.js (no libraries,
 
 ## Redeploying v2 over the live v1 site
 Replace the files in your `buildcore-website` repository folder with this folder's contents (keep your own `assets/config.js`), then Commit and Push in GitHub Desktop. Vercel redeploys in about a minute.
+
+## December 2026: web version 2.61
+- `guide.html` is the web user guide. After editing it, print it again to `downloads/BuildCore_Web_User_Guide_2.61.pdf` (open the page, Print, Save as PDF, A4, background graphics on).
+- `assets/config.js` › `webUrl`: the address where people sign in. When filled, "Sign in to the web version" buttons appear on Home, Features and Download.
+- `assets/lessons.js`: lessons W1-W10 are written lessons for the web version. `web:` on a video lesson is the "On the web version" note.
+- Screen sizes are at the end of `assets/style.css` ("Every screen size").

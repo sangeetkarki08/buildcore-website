@@ -13,13 +13,22 @@
   fill('[data-c="address"]', C.address, function(el,v){ el.textContent=v; });
   fill('[data-c="whatsapp"]', C.whatsapp, function(el,v){ el.href='https://wa.me/'+v; el.style.display=''; });
   fill('[data-c="setup"]', C.setupUrl, function(el,v){ el.href=v; el.classList.remove('off'); });
+  fill('[data-c="web"]', C.webUrl, function(el,v){ el.href=v; el.classList.remove('off'); });
   document.querySelectorAll('[data-c="setup"].off').forEach(function(el){ el.addEventListener('click',function(e){ if(!el.classList.contains('off')) return; e.preventDefault(); alert('The installer link is being set up. Please contact us for the installer.'); }); });
   document.querySelectorAll('[data-c="year"]').forEach(function(el){ el.textContent = new Date().getFullYear(); });
 
   /* ---------- header, progress bar, back to top ---------- */
   var top = document.querySelector('.top'), bar = document.querySelector('.sbar'), tt = document.querySelector('.totop');
   var burger = document.querySelector('.burger'), nav = document.querySelector('.nav');
-  if (burger && nav) burger.addEventListener('click', function(){ nav.classList.toggle('open'); });
+  if (burger && nav){
+    var menu = function(open){ nav.classList.toggle('open', open); burger.setAttribute('aria-expanded', open); burger.textContent = open ? '✕' : '☰'; };
+    menu(false);
+    burger.addEventListener('click', function(e){ e.stopPropagation(); menu(!nav.classList.contains('open')); });
+    document.addEventListener('click', function(e){ if(nav.classList.contains('open') && !nav.contains(e.target)) menu(false); });
+    nav.addEventListener('click', function(e){ if(e.target.closest('a')) menu(false); });
+    document.addEventListener('keydown', function(e){ if(e.key==='Escape') menu(false); });
+    window.addEventListener('resize', function(){ if(innerWidth > 1120) menu(false); });
+  }
   if (tt) tt.addEventListener('click', function(){ window.scrollTo({top:0,behavior:'smooth'}); });
   var ticking = false, scrollFns = [];
   function onScroll(){

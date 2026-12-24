@@ -14,6 +14,11 @@ window.BC_CONFIG = {
   // GitHub Releases or Google Drive and paste the link here.
   setupUrl: "",            // link to BuildCore_Setup_2.35.0_exe.zip
 
-  version:  "2.48.0",
-  released: "November 2026"
+  // Address of the BuildCore web version (where people sign in). When filled,
+  // "Sign in to the web version" buttons appear on the site.
+  webUrl:   "",            // e.g. "https://app.example.com"
+
+  version:  "2.61.0",      // web version
+  desktop:  "2.48.0",      // desktop download on this site
+  released: "December 2026"
 };
