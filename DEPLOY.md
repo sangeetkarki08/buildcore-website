@@ -29,3 +29,9 @@ Lessons without a video show "Video coming soon" and their steps.
 ## 6. The chat (Ask BuildCore)
 `assets/site.js` adds it to every page. It is one file, `assets/buildcore-chat.js`, with the answers inside: no server, no AI cost, and questions are not sent anywhere.
 The answers are the same as in the web version. To change them, edit `engine/help_howto.md` in the app's repository, run `make_chat.py` and replace the file here.
+
+## 7. Being found on Google
+- Five pages answer what contractors search for: `construction-erp-nepal`, `dpr-software`, `boq-ipc-billing-software`, `construction-inventory-software`, `construction-accounting-software-nepal`. They are linked from the home page and every footer.
+- A new page needs its own title, description and `canonical` line, a line in `sitemap.xml`, and a link from another page.
+- When a page changes much, change its `lastmod` in `sitemap.xml`. If the site moves to another domain, change `sangeetkarki.com.np` in every page, `sitemap.xml` and `robots.txt`.
+- `assets/share.png` is the picture shown when a link is shared.

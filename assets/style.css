@@ -357,9 +357,9 @@ form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 
 /* footer */
 footer{background:var(--night);color:var(--d-mute);padding:80px 0 30px;border-top:1px solid var(--d-line);font-size:.93rem}
-footer .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}
+footer .cols{display:grid;grid-template-columns:1.5fr 1.15fr 1fr 1fr 1.25fr;gap:32px}
 footer h4{color:#fff;font-size:.8rem;text-transform:uppercase;letter-spacing:.14em;margin-bottom:16px}
-footer .cols a{display:block;color:var(--d-mute);padding:4px 0}
+footer .cols a{display:block;overflow-wrap:anywhere;color:var(--d-mute);padding:4px 0}
 footer .cols a:hover{color:#fff;text-decoration:none}
 footer p{color:var(--d-mute)}
 footer .legal{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:56px;padding-top:24px;border-top:1px solid var(--d-line);font-size:.84rem}
