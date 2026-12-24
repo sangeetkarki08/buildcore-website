@@ -24,3 +24,4 @@ Lessons without a video show "Video coming soon" and their steps.
 - `assets/guide-index.js` lists the screens for the search on `tutorials.html`. If you rename a heading `id`, change it there too.
 - `downloads/BuildCore_Web_User_Guide_2.61.pdf` holds all of it in one file.
 - `assets/lessons.js`: W1 to W10 are written lessons for the web version.
+- The site has no app screenshots: the Screenshots page and the `img` folder were removed in December 2026 (still in the git history).

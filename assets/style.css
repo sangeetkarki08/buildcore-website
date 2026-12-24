@@ -571,3 +571,14 @@ h1,h2,h3,p,li,td,th,summary{overflow-wrap:break-word}
 .gnav{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin-top:36px}
 @media(max-width:480px){.vd{display:flex}.vd button{min-width:0;flex:1;padding:0 10px}}
 @media print{.scr details>div{display:block}.scr{break-inside:auto}.scr h2,.scr h3,.scr h4,.scr summary{break-after:avoid}.gnav,.dsearch{display:none}}
+
+/* ---------- no app pictures: text in two columns, results as cards ---------- */
+.stage.flat{perspective:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:56px}
+.stage.flat .chip,.stage.flat .chip.c1,.stage.flat .chip.c2,.stage.flat .chip.c3,.stage.flat .chip.c4{position:static;display:flex;animation:none;text-align:left}
+.feat{grid-template-columns:1fr 1fr;align-items:start}
+.feat .pts>ul{margin-top:0}
+.lesson .thumb{aspect-ratio:16/7;background:radial-gradient(circle at 85% 0,rgba(245,165,36,.38),transparent 55%),radial-gradient(circle at 0 100%,rgba(20,184,196,.45),transparent 60%),#0c1a30}
+.lesson .thumb::after{background:none}
+@media (max-width:900px){.stage.flat{grid-template-columns:1fr 1fr}.feat{grid-template-columns:minmax(0,1fr);gap:18px}}
+@media (max-width:560px){.stage.flat{grid-template-columns:1fr}}
+@media print{.feat{display:block}}

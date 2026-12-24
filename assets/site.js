@@ -74,12 +74,6 @@
       i = (i+1) % w.length; w[i].classList.add('on'); fit(); }, 2600);
   });
 
-  /* ---------- hero: tilted dashboard straightens as you scroll ---------- */
-  var br = document.querySelector('.browser');
-  if (br && !RM){
-    scrollFns.push(function(y){ var p = Math.min(1, y/420); br.style.transform = 'rotateX('+(20*(1-p))+'deg) scale('+(0.94+0.06*p)+')'; });
-  }
-
   /* ---------- parallax for blobs ---------- */
   var blobs = document.querySelectorAll('.blob');
   if (blobs.length && !RM) scrollFns.push(function(y){ if(y > 1200) return; blobs.forEach(function(b,i){ b.style.translate = '0 '+(y*(0.15+i*0.08))+'px'; }); });
@@ -102,13 +96,6 @@
   /* ---------- spotlight cards follow the mouse ---------- */
   document.querySelectorAll('.spot').forEach(function(c){
     c.addEventListener('mousemove', function(e){ var r = c.getBoundingClientRect(); c.style.setProperty('--mx',(e.clientX-r.left)+'px'); c.style.setProperty('--my',(e.clientY-r.top)+'px'); });
-  });
-
-  /* ---------- 3D tilt on screenshots ---------- */
-  if (!RM && matchMedia('(hover:hover)').matches) document.querySelectorAll('[data-tilt]').forEach(function(el){
-    el.addEventListener('mousemove', function(e){ var r = el.getBoundingClientRect(), x = (e.clientX-r.left)/r.width-.5, y = (e.clientY-r.top)/r.height-.5;
-      el.style.transform = 'perspective(1200px) rotateY('+(x*7)+'deg) rotateX('+(-y*7)+'deg) translateY(-4px)'; });
-    el.addEventListener('mouseleave', function(){ el.style.transform = ''; });
   });
 
   /* ---------- sub nav highlights the section in view ---------- */

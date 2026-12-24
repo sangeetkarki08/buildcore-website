@@ -8,7 +8,6 @@
 <meta name="theme-color" content="#060b17">
 <meta property="og:title" content="Video course – BuildCore">
 <meta property="og:description" content="Learn BuildCore in 21 narrated lessons: one company and one project from installation to month end.">
-<meta property="og:image" content="img/dash_full.jpg">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
@@ -19,7 +18,7 @@
 <div class="sbar"></div>
 <header class="top"><div class="wrap">
   <a class="brand" href="index.html"><span class="logo">B</span><span>BuildCore<small>CONSTRUCTION ERP</small></span></a>
-  <nav class="nav"><a href="vision.html">Vision</a><a href="features.html">Features</a><a href="editions.html">Editions</a><a href="tutorials.html" class=on>Tutorials</a><a href="screenshots.html">Screenshots</a><a href="releases.html">What's new</a><a href="download.html">Download</a><a class="btn primary sm" href="contact.html#demo">Book a demo</a></nav>
+  <nav class="nav"><a href="vision.html">Vision</a><a href="features.html">Features</a><a href="editions.html">Editions</a><a href="tutorials.html" class=on>Tutorials</a><a href="releases.html">What's new</a><a href="download.html">Download</a><a class="btn primary sm" href="contact.html#demo">Book a demo</a></nav>
   <button class="burger" aria-label="Menu">☰</button>
 </div></header>
 <main>
@@ -83,7 +82,7 @@
   <div class="cols">
     <div><a class="brand" href="index.html"><span class="logo">B</span><span>BuildCore<small>CONSTRUCTION ERP</small></span></a>
       <p style="margin-top:16px;max-width:340px">One system for the site, the store, billing, machines, cash and the books. Made for contractors in Nepal.</p></div>
-    <div><h4>Product</h4><a href="vision.html">Vision</a><a href="features.html">Features</a><a href="editions.html">Editions &amp; licence</a><a href="screenshots.html">Screenshots</a><a href="releases.html">What's new</a></div>
+    <div><h4>Product</h4><a href="vision.html">Vision</a><a href="features.html">Features</a><a href="editions.html">Editions &amp; licence</a><a href="releases.html">What's new</a></div>
     <div><h4>Learn</h4><a href="tutorials.html#video">Videos</a><a href="tutorials.html#document">Documents</a><a href="tutorials.html#faq">Questions</a><a href="download.html">Download</a></div>
     <div><h4>Contact</h4><a data-c="phone" href="tel:+9779860579415">9860579415</a><a data-c="email" href="mailto:sangeetkarki08@gmail.com">sangeetkarki08@gmail.com</a><a href="contact.html">Pricing</a><a href="contact.html#demo">Book a demo</a></div>
   </div>
@@ -105,7 +104,7 @@
   else out='<h3 style="margin:22px 0 10px">'+ch.ch+'</h3><div class="lessons">';
   ch.lessons.forEach(function(l,li){ l.chap=ch.ch; all.push(l); if(l.video){vids++;mins+=parseInt(l.dur)||0;}
    if(!isV){out+='<button class="lesson wl'+(done[l.id]?' done':'')+'" data-id="'+l.id+'"><div class="body"><span class="wn">'+l.id+'</span><b>'+l.title+'</b><p>'+l.about+'</p><span class="soon ready">'+l.dur+'</span></div></button>';return;}
-   out+='<button class="lesson'+(done[l.id]?' done':'')+'" data-r style="--i:'+(li%2)+'" data-id="'+l.id+'"><div class="thumb" style="background-image:url(img/'+l.thumb+'.jpg)"><span class="play">'+(l.video?'▶':'📖')+'</span><span class="num">'+l.id+'</span><span class="dur">'+l.dur+'</span></div><div class="body"><b>'+l.title+'</b><p>'+l.about+'</p><span class="soon'+(l.video?' ready':'')+'">'+(l.video?'▶ VIDEO + WRITTEN STEPS':'WRITTEN LESSON')+'</span><span class="wtag">'+(l.web?'WEB NOTE':'')+'</span></div></button>';
+   out+='<button class="lesson'+(done[l.id]?' done':'')+'" data-r style="--i:'+(li%2)+'" data-id="'+l.id+'"><div class="thumb"><span class="play">'+(l.video?'▶':'📖')+'</span><span class="num">'+l.id+'</span><span class="dur">'+l.dur+'</span></div><div class="body"><b>'+l.title+'</b><p>'+l.about+'</p><span class="soon'+(l.video?' ready':'')+'">'+(l.video?'▶ VIDEO + WRITTEN STEPS':'WRITTEN LESSON')+'</span><span class="wtag">'+(l.web?'WEB NOTE':'')+'</span></div></button>';
   });
   if(isV)html+=out+'</div></div>'; else whtml+=out+'</div>';
  });
